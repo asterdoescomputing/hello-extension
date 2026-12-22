@@ -20,6 +20,11 @@ git clone https://github.com/asterdoescomputing/hello-extension.git
 
 Or use GitHub's **Code > Download ZIP** option and unzip the download. Keep track of the folder where you save the files; you'll select that folder in Chrome.
 
+<p align="center">
+  <img src="preview.jpg" width="100" hspace="10" />
+  <img src="illustration.jpg" width="100" hspace="10" />
+</p>
+
 ## Load the extension in Chrome
 
 1. Open `chrome://extensions` in Chrome.
